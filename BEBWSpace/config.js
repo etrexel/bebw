@@ -95,6 +95,12 @@ window.MYSPACE_CONFIG = {
         artist: "xX_SilvermoonSceneKid_Xx",
         src: "assets/audio/eversong-nights.wav",
         plays: "133,799"
+      },
+      {
+        title: "Unplugged Controller (Gbox Edition)",
+        artist: "Late Night Banter",
+        src: "assets/audio/gbox-lofi.mp3",
+        plays: "420,069"
       }
     ]
   },
